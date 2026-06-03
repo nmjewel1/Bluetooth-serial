@@ -1,0 +1,6 @@
+{
+  "name": "Serial Bluetooth",
+  "description": "একটি আধুনিক সিরিয়াল ব্লুটুথ টার্মিনাল অ্যাপ। এটি দিয়ে মাইক্রোকন্ট্রোলার বা আরডুইনো এবং অন্য যে কোন ব্লুটুথ ডিভাইসে সিরিয়াল ডাটা আদান-প্রদান করা যায়। A modern Serial Bluetooth Terminal app for communicating with microcontrollers like Arduino and custom Bluetooth devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
